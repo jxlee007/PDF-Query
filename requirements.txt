@@ -14,3 +14,4 @@ typing-extensions
 # Environment and UI
 python-dotenv
 streamlit
+greenlet 
