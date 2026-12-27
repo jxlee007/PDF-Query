@@ -73,7 +73,7 @@ def initialize_app():
         st.stop()
     
     # Initialize LLM and Embeddings
-    llm = ChatGoogleGenerativeAI(model="gemini-2.5-flash", google_api_key=google_api_key, temperature=0.3)
+    llm = ChatGoogleGenerativeAI(model="gemini-3.5-flash-lite", google_api_key=google_api_key)
     embedding = GoogleGenerativeAIEmbeddings(model="models/gemini-embedding-001", google_api_key=google_api_key)
     
     return llm, embedding
